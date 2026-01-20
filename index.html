@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>IT Final Exam - 80 Questions</title>
+
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        direction: rtl; /* اتجاه الصفحة العام عربي */
+        background: #f0f2f5;
+        padding: 20px;
+        line-height: 1.6;
+    }
+    .container {
+        max-width: 900px;
+        margin: auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h2 { text-align: center; color: #1a73e8; margin-bottom: 30px; }
+    
+    .question {
+        background: #fafafa;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-left: 5px solid #1a73e8; /* التمييز من اليسار */
+        border-radius: 4px;
+        direction: ltr; /* محاذاة السؤال والخيارات لليسار */
+        text-align: left;
+    }
+    
+    .question p { font-weight: bold; margin-bottom: 10px; font-size: 17px; }
+    
+    .answers label {
+        display: block;
+        padding: 10px;
+        margin: 5px 0;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .answers label:hover { background: #f1f1f1; }
+    
+    .correct { background: #d4edda !important; border-color: #28a745 !important; color: #155724; }
+    .wrong { background: #f8d7da !important; border-color: #dc3545 !important; color: #721c24; }
+    
+    .btn-container { text-align: center; margin-top: 30px; }
+    button {
+        background: #1a73e8;
+        color: white;
+        border: none;
+        padding: 15px 50px;
+        font-size: 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-family: 'Segoe UI';
+    }
+    button:hover { background: #1557b0; }
+    
+    #result {
+        text-align: center;
+        font-size: 26px;
+        font-weight: bold;
+        margin-top: 20px;
+        color: #1a73e8;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Society Information Technology – Final Exam (HUM 4108)</h2>
+    <form id="quiz">
+
+    <div class="question"><p>1. Why does software need a license?</p>
+    <div class="answers">
+        <label><input type="radio" name="q1"> This is how it is bought and sold.</label>
+        <label><input type="radio" name="q1" data-correct="true"> To protect the intellectual property of its creators.</label>
+        <label><input type="radio" name="q1"> To make it difficult to buy.</label>
+        <label><input type="radio" name="q1"> So that it does not break privacy laws.</label>
+    </div></div>
+
+    <div class="question"><p>2. ........ deals with the protection of an individual's information which is implemented while using the Internet.</p>
+    <div class="answers">
+        <label><input type="radio" name="q2"> Digital agony</label>
+        <label><input type="radio" name="q2" data-correct="true"> Digital privacy</label>
+        <label><input type="radio" name="q2"> Digital secrecy</label>
+        <label><input type="radio" name="q2"> Digital protection</label>
+    </div></div>
+
+    <div class="question"><p>3. MIT Licence is Least restrictive open source license.</p>
+    <div class="answers">
+        <label><input type="radio" name="q3" data-correct="true"> True</label>
+        <label><input type="radio" name="q3"> False</label>
+    </div></div>
+
+    <div class="question"><p>4. ........is an example of freeware</p>
+    <div class="answers">
+        <label><input type="radio" name="q4" data-correct="true"> Internet Explore</label>
+        <label><input type="radio" name="q4"> Antivirus software</label>
+        <label><input type="radio" name="q4"> Matlab</label>
+    </div></div>
+
+    <div class="question"><p>5. Open Source software can be edited / developed by anyone.</p>
+    <div class="answers">
+        <label><input type="radio" name="q5" data-correct="true"> True</label>
+        <label><input type="radio" name="q5"> False</label>
+    </div></div>
+
+    <div class="question"><p>6. The following can be patented:</p>
+    <div class="answers">
+        <label><input type="radio" name="q6"> Machine</label>
+        <label><input type="radio" name="q6"> Process</label>
+        <label><input type="radio" name="q6"> Composition of matter</label>
+        <label><input type="radio" name="q6" data-correct="true"> All of the above</label>
+    </div></div>
+
+    <div class="question"><p>7. Symbol of Mercedes-Benz is:</p>
+    <div class="answers">
+        <label><input type="radio" name="q7"> Copyright</label>
+        <label><input type="radio" name="q7"> Patent</label>
+        <label><input type="radio" name="q7" data-correct="true"> Trademark</label>
+        <label><input type="radio" name="q7"> All of the above</label>
+    </div></div>
+
+    <div class="question"><p>8. Trade mark is capable of distinguishing the goods or services of one person from those of others.</p>
+    <div class="answers">
+        <label><input type="radio" name="q8"> is represented graphically</label>
+        <label><input type="radio" name="q8"> distinguishes goods</label>
+        <label><input type="radio" name="q8"> includes shapes</label>
+        <label><input type="radio" name="q8" data-correct="true"> All of the above</label>
+    </div></div>
+
+    <div class="question"><p>9. A company wishes to ensure that no one else can use their logo.</p>
+    <div class="answers">
+        <label><input type="radio" name="q9"> Copy rights</label>
+        <label><input type="radio" name="q9" data-correct="true"> Trade mark</label>
+        <label><input type="radio" name="q9"> Patent</label>
+        <label><input type="radio" name="q9"> Industrial designs</label>
+    </div></div>
+
+    <div class="question"><p>10. Microsoft windows is a...... type of operating software</p>
+    <div class="answers">
+        <label><input type="radio" name="q10"> disk fragmenter</label>
+        <label><input type="radio" name="q10"> freeware</label>
+        <label><input type="radio" name="q10"> shareware</label>
+        <label><input type="radio" name="q10" data-correct="true"> proprietary software</label>
+    </div></div>
+
+    <div class="question"><p>11. The user must agree to the ........ terms and agreements when they use an open source software.</p>
+    <div class="answers">
+        <label><input type="radio" name="q11"> system</label>
+        <label><input type="radio" name="q11" data-correct="true"> license</label>
+        <label><input type="radio" name="q11"> community</label>
+        <label><input type="radio" name="q11"> programmer</label>
+    </div></div>
+
+    <div class="question"><p>12. What is meant by proprietary software?</p>
+    <div class="answers">
+        <label><input type="radio" name="q12" data-correct="true"> Software owned by an organization; you may need to buy a license.</label>
+        <label><input type="radio" name="q12"> Freely available, constantly upgraded by users.</label>
+    </div></div>
+
+    <div class="question"><p>13. Is computer software licensed under exclusive legal right of the copy right holder?</p>
+    <div class="answers">
+        <label><input type="radio" name="q13"> open source software</label>
+        <label><input type="radio" name="q13" data-correct="true"> Proprietary Software</label>
+        <label><input type="radio" name="q13"> Public Domain Software</label>
+        <label><input type="radio" name="q13"> Free Software</label>
+    </div></div>
+
+    <div class="question"><p>14. Which of the following is a disadvantage of proprietary software?</p>
+    <div class="answers">
+        <label><input type="radio" name="q14"> You need to be an expert</label>
+        <label><input type="radio" name="q14" data-correct="true"> You have to pay for this type of software</label>
+        <label><input type="radio" name="q14"> It's often free</label>
+        <label><input type="radio" name="q14"> You can edit the source code</label>
+    </div></div>
+
+    <div class="question"><p>15. Which of the following is not open source software?</p>
+    <div class="answers">
+        <label><input type="radio" name="q15"> Linux</label>
+        <label><input type="radio" name="q15"> Ubuntu</label>
+        <label><input type="radio" name="q15"> Open Office</label>
+        <label><input type="radio" name="q15" data-correct="true"> Window 10</label>
+    </div></div>
+
+    <div class="question"><p>16. ....... is a set of beliefs about right and wrong behaviour within a society.</p>
+    <div class="answers">
+        <label><input type="radio" name="q16"> Morals</label>
+        <label><input type="radio" name="q16" data-correct="true"> Ethics</label>
+        <label><input type="radio" name="q16"> Law</label>
+        <label><input type="radio" name="q16"> Protocol</label>
+    </div></div>
+
+    <div class="question"><p>17. Morals may vary according to:</p>
+    <div class="answers">
+        <label><input type="radio" name="q17"> Religion</label>
+        <label><input type="radio" name="q17"> Education</label>
+        <label><input type="radio" name="q17"> Gender</label>
+        <label><input type="radio" name="q17" data-correct="true"> all the previous</label>
+    </div></div>
+
+    <div class="question"><p>18. ........ a calling that requires specialized knowledge and intensive academic preparation.</p>
+    <div class="answers">
+        <label><input type="radio" name="q18" data-correct="true"> Profession</label>
+        <label><input type="radio" name="q18"> License</label>
+        <label><input type="radio" name="q18"> Certificate</label>
+        <label><input type="radio" name="q18"> Skill</label>
+    </div></div>
+
+    <div class="question"><p>19. Which of these is NOT among the eight principles of IEEE-CS/ACM?</p>
+    <div class="answers">
+        <label><input type="radio" name="q19"> Public</label>
+        <label><input type="radio" name="q19"> Profession</label>
+        <label><input type="radio" name="q19"> Product</label>
+        <label><input type="radio" name="q19" data-correct="true"> Environment</label>
+    </div></div>
+
+    <div class="question"><p>20. .......... is formal course work completed before practicing the profession.</p>
+    <div class="answers">
+        <label><input type="radio" name="q20" data-correct="true"> Initial professional education</label>
+        <label><input type="radio" name="q20"> Certification</label>
+        <label><input type="radio" name="q20"> Accreditation</label>
+        <label><input type="radio" name="q20"> Licensing</label>
+    </div></div>
+
+    <div class="question"><p>21. Which one of the following is a type of antivirus program?</p>
+    <div class="answers">
+        <label><input type="radio" name="q21"> PowerPoint</label>
+        <label><input type="radio" name="q21"> Notepad</label>
+        <label><input type="radio" name="q21"> Matlab</label>
+        <label><input type="radio" name="q21" data-correct="true"> Avira</label>
+    </div></div>
+
+    <div class="question"><p>22. .......is a piece of software that can replicate itself and infect a computer.</p>
+    <div class="answers">
+        <label><input type="radio" name="q22" data-correct="true"> Virus</label>
+        <label><input type="radio" name="q22"> Sniffer</label>
+        <label><input type="radio" name="q22"> Spyware</label>
+        <label><input type="radio" name="q22"> Phish</label>
+    </div></div>
+
+    <div class="question"><p>23. A Program designed to destroy data and "infect" other computers is called a .......</p>
+    <div class="answers">
+        <label><input type="radio" name="q23"> torpedo</label>
+        <label><input type="radio" name="q23" data-correct="true"> virus</label>
+        <label><input type="radio" name="q23"> hurricane</label>
+    </div></div>
+
+    <div class="question"><p>24. Choose an example of Malware:</p>
+    <div class="answers">
+        <label><input type="radio" name="q24"> Denial of Service</label>
+        <label><input type="radio" name="q24" data-correct="true"> Trojan horse</label>
+        <label><input type="radio" name="q24"> Internet scams</label>
+    </div></div>
+
+    <div class="question"><p>25. ........ executes when a computer starts up because it resides in the boot sector.</p>
+    <div class="answers">
+        <label><input type="radio" name="q25"> Worm</label>
+        <label><input type="radio" name="q25" data-correct="true"> Boot sector virus</label>
+        <label><input type="radio" name="q25"> Scareware</label>
+        <label><input type="radio" name="q25"> Adware</label>
+    </div></div>
+
+    <div class="question"><p>26. A computer program that copies itself to other computers across the internet:</p>
+    <div class="answers">
+        <label><input type="radio" name="q26"> boot sector virus</label>
+        <label><input type="radio" name="q26" data-correct="true"> Worms</label>
+        <label><input type="radio" name="q26"> adware</label>
+    </div></div>
+
+    <div class="question"><p>27. Malware is short for ... software.</p>
+    <div class="answers">
+        <label><input type="radio" name="q27"> malignant</label>
+        <label><input type="radio" name="q27" data-correct="true"> malicious</label>
+        <label><input type="radio" name="q27"> malevolent</label>
+    </div></div>
+
+    <div class="question"><p>28. The act of making a duplicate copy of data is called a....</p>
+    <div class="answers">
+        <label><input type="radio" name="q28"> cache memory</label>
+        <label><input type="radio" name="q28"> copyright</label>
+        <label><input type="radio" name="q28" data-correct="true"> backup</label>
+        <label><input type="radio" name="q28"> encryption</label>
+    </div></div>
+
+    <div class="question"><p>29. Refers to online illegal acts like distribution of malware or identify theft.</p>
+    <div class="answers">
+        <label><input type="radio" name="q29" data-correct="true"> crime ware</label>
+        <label><input type="radio" name="q29"> cyberbullying</label>
+        <label><input type="radio" name="q29"> cyberwarfare</label>
+    </div></div>
+
+    <div class="question"><p>30. ........ people's online journals to keep diaries of daily activities.</p>
+    <div class="answers">
+        <label><input type="radio" name="q30" data-correct="true"> blogs</label>
+        <label><input type="radio" name="q30"> chat rooms</label>
+        <label><input type="radio" name="q30"> IMN</label>
+    </div></div>
+
+    <div class="question"><p>31. Detailed descriptions of individuals on OSN are electronic:</p>
+    <div class="answers">
+        <label><input type="radio" name="q31"> cookies</label>
+        <label><input type="radio" name="q31" data-correct="true"> profiles</label>
+        <label><input type="radio" name="q31"> web bugs</label>
+    </div></div>
+
+    <div class="question"><p>32. Multiple personality is a/an..... issue in OSN.</p>
+    <div class="answers">
+        <label><input type="radio" name="q32"> privacy</label>
+        <label><input type="radio" name="q32" data-correct="true"> ethical</label>
+        <label><input type="radio" name="q32"> social</label>
+    </div></div>
+
+    <div class="question"><p>33. Information people voluntarily post is used to create their:</p>
+    <div class="answers">
+        <label><input type="radio" name="q33"> access approval</label>
+        <label><input type="radio" name="q33" data-correct="true"> online identity</label>
+        <label><input type="radio" name="q33"> phish</label>
+    </div></div>
+
+    <div class="question"><p>34. Using Internet to hurt or embarrass another person:</p>
+    <div class="answers">
+        <label><input type="radio" name="q34" data-correct="true"> cyberbullying</label>
+        <label><input type="radio" name="q34"> online harassment</label>
+        <label><input type="radio" name="q34"> unethical communication</label>
+    </div></div>
+
+    <div class="question"><p>35. A hacker is someone who accesses a network illegally.</p>
+    <div class="answers">
+        <label><input type="radio" name="q35" data-correct="true"> True</label>
+        <label><input type="radio" name="q35"> False</label>
+    </div></div>
+
+    <div class="question"><p>36. What happens when your digital info gets into the wrong hands?</p>
+    <div class="answers">
+        <label><input type="radio" name="q36"> get special offers</label>
+        <label><input type="radio" name="q36" data-correct="true"> be a victim of hacks/phishing</label>
+        <label><input type="radio" name="q36"> get a good job</label>
+    </div></div>
+
+    <div class="question"><p>37. Legal concept giving creators right to control distribution:</p>
+    <div class="answers">
+        <label><input type="radio" name="q37"> Piracy</label>
+        <label><input type="radio" name="q37"> Ethics</label>
+        <label><input type="radio" name="q37" data-correct="true"> Copyright</label>
+    </div></div>
+
+    <div class="question"><p>38. Copying work and using it as your own without source:</p>
+    <div class="answers">
+        <label><input type="radio" name="q38" data-correct="true"> Plagiarism</label>
+        <label><input type="radio" name="q38"> Piracy</label>
+        <label><input type="radio" name="q38"> Copyright</label>
+    </div></div>
+
+    <div class="question"><p>39. Protecting rights of originator of text or programs:</p>
+    <div class="answers">
+        <label><input type="radio" name="q39"> computer privacy</label>
+        <label><input type="radio" name="q39"> encryption</label>
+        <label><input type="radio" name="q39" data-correct="true"> copyright</label>
+    </div></div>
+
+    <div class="question"><p>40. Shareware entitles a user to:</p>
+    <div class="answers">
+        <label><input type="radio" name="q40"> use for free forever</label>
+        <label><input type="radio" name="q40" data-correct="true"> use for free for limited period</label>
+        <label><input type="radio" name="q40"> freely modify code</label>
+    </div></div>
+
+    <div class="question"><p>41. Provides bank customers privacy of financial records:</p>
+    <div class="answers">
+        <label><input type="radio" name="q41"> Privacy Act 1974</label>
+        <label><input type="radio" name="q41" data-correct="true"> Right to financial privacy Act</label>
+        <label><input type="radio" name="q41"> none</label>
+    </div></div>
+
+    <div class="question"><p>42. Requires schools to grant student access to records:</p>
+    <div class="answers">
+        <label><input type="radio" name="q42"> Privacy Act 1974</label>
+        <label><input type="radio" name="q42" data-correct="true"> Family Education Right and Privacy</label>
+        <label><input type="radio" name="q42"> none</label>
+    </div></div>
+
+    <div class="question"><p>43. ........ is a formal guide for ethics in computer society.</p>
+    <div class="answers">
+        <label><input type="radio" name="q43"> Agreement of employment</label>
+        <label><input type="radio" name="q43" data-correct="true"> code of conduct</label>
+        <label><input type="radio" name="q43"> License</label>
+    </div></div>
+
+    <div class="question"><p>44. A code of conduct for computers is:</p>
+    <div class="answers">
+        <label><input type="radio" name="q44"> A law</label>
+        <label><input type="radio" name="q44" data-correct="true"> set of rules defining what can/cannot be done</label>
+        <label><input type="radio" name="q44"> distribution rules</label>
+    </div></div>
+
+    <div class="question"><p>45. ACM/IEEE code aims to provide professional standards for developers.</p>
+    <div class="answers">
+        <label><input type="radio" name="q45" data-correct="true"> True</label>
+        <label><input type="radio" name="q45"> False</label>
+    </div></div>
+
+    <div class="question"><p>46. A professional is someone who:</p>
+    <div class="answers">
+        <label><input type="radio" name="q46"> requires training</label>
+        <label><input type="radio" name="q46"> exercises discretion</label>
+        <label><input type="radio" name="q46" data-correct="true"> all of the above</label>
+    </div></div>
+
+    <div class="question"><p>47. Which is NOT among the four primary issues of computer ethics?</p>
+    <div class="answers">
+        <label><input type="radio" name="q47"> Accuracy</label>
+        <label><input type="radio" name="q47"> privacy</label>
+        <label><input type="radio" name="q47" data-correct="true"> ownership</label>
+    </div></div>
+
+    <div class="question"><p>48. Hacking comes under...</p>
+    <div class="answers">
+        <label><input type="radio" name="q48"> Encryption</label>
+        <label><input type="radio" name="q48" data-correct="true"> Computer crime</label>
+        <label><input type="radio" name="q48"> Data security</label>
+    </div></div>
+
+    <div class="question"><p>49. The right to have no public personal identity:</p>
+    <div class="answers">
+        <label><input type="radio" name="q49"> Solitude</label>
+        <label><input type="radio" name="q49" data-correct="true"> Anonymity</label>
+        <label><input type="radio" name="q49"> Intimacy</label>
+    </div></div>
+
+    <div class="question"><p>50. The right not to be monitored:</p>
+    <div class="answers">
+        <label><input type="radio" name="q50" data-correct="true"> Solitude</label>
+        <label><input type="radio" name="q50"> Anonymity</label>
+        <label><input type="radio" name="q50"> Intimacy</label>
+    </div></div>
+
+    <div class="question"><p>51. Location-based tracking (LTS) may lead to ...... problem:</p>
+    <div class="answers">
+        <label><input type="radio" name="q51" data-correct="true"> Privacy</label>
+        <label><input type="radio" name="q51"> commercial</label>
+        <label><input type="radio" name="q51"> social</label>
+    </div></div>
+
+    <div class="question"><p>52. Privacy concerning protection of unauthorized access to info:</p>
+    <div class="answers">
+        <label><input type="radio" name="q52" data-correct="true"> Information privacy</label>
+        <label><input type="radio" name="q52"> personal privacy</label>
+        <label><input type="radio" name="q52"> family privacy</label>
+    </div></div>
+
+    <div class="question"><p>53. Which is NOT a pillar of digital privacy?</p>
+    <div class="answers">
+        <label><input type="radio" name="q53"> Information</label>
+        <label><input type="radio" name="q53"> Personal</label>
+        <label><input type="radio" name="q53" data-correct="true"> Family</label>
+    </div></div>
+
+    <div class="question"><p>54. The right most valued by a free people is:</p>
+    <div class="answers">
+        <label><input type="radio" name="q54"> security</label>
+        <label><input type="radio" name="q54" data-correct="true"> privacy</label>
+        <label><input type="radio" name="q54"> freedom</label>
+    </div></div>
+
+    <div class="question"><p>55. ...... occurs when someone impersonates a person.</p>
+    <div class="answers">
+        <label><input type="radio" name="q55"> spam</label>
+        <label><input type="radio" name="q55" data-correct="true"> identity theft</label>
+        <label><input type="radio" name="q55"> viruses</label>
+    </div></div>
+
+    <div class="question"><p>56. Software collecting info without permission:</p>
+    <div class="answers">
+        <label><input type="radio" name="q56" data-correct="true"> Tracking software / spyware</label>
+        <label><input type="radio" name="q56"> Firewall</label>
+        <label><input type="radio" name="q56"> Phishing</label>
+    </div></div>
+
+    <div class="question"><p>57. Surveillance cameras diminish the personal.......</p>
+    <div class="answers">
+        <label><input type="radio" name="q57" data-correct="true"> privacy</label>
+        <label><input type="radio" name="q57"> security</label>
+        <label><input type="radio" name="q57"> integrity</label>
+    </div></div>
+
+    <div class="question"><p>58. Organizations announce customers about data breaches.</p>
+    <div class="answers">
+        <label><input type="radio" name="q58" data-correct="true"> True</label>
+        <label><input type="radio" name="q58"> False</label>
+    </div></div>
+
+    <div class="question"><p>59. Information used for unauthorized purposes:</p>
+    <div class="answers">
+        <label><input type="radio" name="q59"> Intrusion</label>
+        <label><input type="radio" name="q59" data-correct="true"> Misuse of information</label>
+        <label><input type="radio" name="q59"> Hacking</label>
+    </div></div>
+
+    <div class="question"><p>60. Encryption is a ..... safeguard of data.</p>
+    <div class="answers">
+        <label><input type="radio" name="q60"> Contractual</label>
+        <label><input type="radio" name="q60" data-correct="true"> Technical</label>
+        <label><input type="radio" name="q60"> Legal</label>
+    </div></div>
+
+    <div class="question"><p>61. A criminal activity where a computer is the target:</p>
+    <div class="answers">
+        <label><input type="radio" name="q61" data-correct="true"> Computer crime</label>
+        <label><input type="radio" name="q61"> Data crime</label>
+        <label><input type="radio" name="q61"> Online crime</label>
+    </div></div>
+
+    <div class="question"><p>62. Hacking for a cause is called:</p>
+    <div class="answers">
+        <label><input type="radio" name="q62"> Activism</label>
+        <label><input type="radio" name="q62" data-correct="true"> Hacktivism</label>
+        <label><input type="radio" name="q62"> Black-hat</label>
+    </div></div>
+
+    <div class="question"><p>63. ....... diminish the system's ability to function:</p>
+    <div class="answers">
+        <label><input type="radio" name="q63"> Phishing</label>
+        <label><input type="radio" name="q63" data-correct="true"> DDoS</label>
+        <label><input type="radio" name="q63"> Spyware</label>
+    </div></div>
+
+    <div class="question"><p>64. Computer crimes target the hardware only.</p>
+    <div class="answers">
+        <label><input type="radio" name="q64"> True</label>
+        <label><input type="radio" name="q64" data-correct="true"> False</label>
+    </div></div>
+
+    <div class="question"><p>65. Which is NOT a motive for computer crimes?</p>
+    <div class="answers">
+        <label><input type="radio" name="q65"> Hate</label>
+        <label><input type="radio" name="q65" data-correct="true"> Stupidity</label>
+        <label><input type="radio" name="q65"> Joke</label>
+    </div></div>
+
+    <div class="question"><p>66. Reason for growth of cybercrime:</p>
+    <div class="answers">
+        <label><input type="radio" name="q66"> Terrorism</label>
+        <label><input type="radio" name="q66" data-correct="true"> Anonymity</label>
+        <label><input type="radio" name="q66"> Decreasing dependency</label>
+    </div></div>
+
+    <div class="question"><p>67. Objective of computer security:</p>
+    <div class="answers">
+        <label><input type="radio" name="q67"> Confidentiality</label>
+        <label><input type="radio" name="q67"> Integrity</label>
+        <label><input type="radio" name="q67"> Availability</label>
+        <label><input type="radio" name="q67" data-correct="true"> All of the previous</label>
+    </div></div>
+
+    <div class="question"><p>68. Prevent unauthorized access to third parties:</p>
+    <div class="answers">
+        <label><input type="radio" name="q68" data-correct="true"> Confidentiality</label>
+        <label><input type="radio" name="q68"> Integrity</label>
+        <label><input type="radio" name="q68"> Availability</label>
+    </div></div>
+
+    <div class="question"><p>69. Prevention of access to physical facilities is....... Privacy.</p>
+    <div class="answers">
+        <label><input type="radio" name="q69" data-correct="true"> Physical</label>
+        <label><input type="radio" name="q69"> Personal</label>
+        <label><input type="radio" name="q69"> Institutional</label>
+    </div></div>
+
+    <div class="question"><p>70. .......isolates sensitive portions from the outside world.</p>
+    <div class="answers">
+        <label><input type="radio" name="q70"> Antivirus</label>
+        <label><input type="radio" name="q70" data-correct="true"> Firewall</label>
+        <label><input type="radio" name="q70"> sniffer</label>
+    </div></div>
+
+    <div class="question"><p>71. Program installed to eavesdrop on network traffic:</p>
+    <div class="answers">
+        <label><input type="radio" name="q71"> Antivirus</label>
+        <label><input type="radio" name="q71"> Firewall</label>
+        <label><input type="radio" name="q71" data-correct="true"> sniffer</label>
+    </div></div>
+
+    <div class="question"><p>72. This encryption has a private and a public key:</p>
+    <div class="answers">
+        <label><input type="radio" name="q72"> symmetric</label>
+        <label><input type="radio" name="q72" data-correct="true"> asymmetric encryption</label>
+        <label><input type="radio" name="q72"> hash</label>
+    </div></div>
+
+    <div class="question"><p>73. When the encryption and decryption keys are the same:</p>
+    <div class="answers">
+        <label><input type="radio" name="q73" data-correct="true"> symmetric encryption</label>
+        <label><input type="radio" name="q73"> hash</label>
+        <label><input type="radio" name="q73"> asymmetric</label>
+    </div></div>
+
+    <div class="question"><p>74. Which encryption faces key distribution problem:</p>
+    <div class="answers">
+        <label><input type="radio" name="q74" data-correct="true"> symmetric encryption</label>
+        <label><input type="radio" name="q74"> asymmetric</label>
+        <label><input type="radio" name="q74"> digital signature</label>
+    </div></div>
+
+    <div class="question"><p>75. Gathers info about user to assure they are genuine:</p>
+    <div class="answers">
+        <label><input type="radio" name="q75"> Digital signature</label>
+        <label><input type="radio" name="q75" data-correct="true"> Authentication</label>
+        <label><input type="radio" name="q75"> Authorization</label>
+    </div></div>
+
+    <div class="question"><p>76. A digital signature performs a function similar to a:</p>
+    <div class="answers">
+        <label><input type="radio" name="q76"> Thump impression</label>
+        <label><input type="radio" name="q76" data-correct="true"> Written Signature</label>
+        <label><input type="radio" name="q76"> Scanning</label>
+    </div></div>
+
+    <div class="question"><p>77. Submitted digital signatures can never be disowned. This is....</p>
+    <div class="answers">
+        <label><input type="radio" name="q77" data-correct="true"> Nonrepudiation</label>
+        <label><input type="radio" name="q77"> authentication</label>
+        <label><input type="radio" name="q77"> digital signature</label>
+    </div></div>
+
+    <div class="question"><p>78. Authentication methods include the following EXCEPT:</p>
+    <div class="answers">
+        <label><input type="radio" name="q78"> Username</label>
+        <label><input type="radio" name="q78"> fingerprint</label>
+        <label><input type="radio" name="q78" data-correct="true"> shopping card</label>
+    </div></div>
+
+    <div class="question"><p>79. Secret code to allow a user to access a network:</p>
+    <div class="answers">
+        <label><input type="radio" name="q79"> User name</label>
+        <label><input type="radio" name="q79" data-correct="true"> password</label>
+        <label><input type="radio" name="q79"> encryption key</label>
+    </div></div>
+
+    <div class="question"><p>80. Audit log records who logged on, when, and which computer.</p>
+    <div class="answers">
+        <label><input type="radio" name="q80" data-correct="true"> True</label>
+        <label><input type="radio" name="q80"> False</label>
+    </div></div>
+
+    <div class="btn-container">
+        <button type="button" onclick="check()">إنهاء الامتحان وإظهار النتيجة</button>
+    </div>
+
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+function check() {
+    let score = 0;
+    let qs = document.querySelectorAll('.question');
+    
+    qs.forEach(q => {
+        let options = q.querySelectorAll('label');
+        options.forEach(l => {
+            let input = l.querySelector('input');
+            l.classList.remove('correct', 'wrong');
+            
+            if (input.dataset.correct === "true") {
+                l.classList.add('correct');
+            }
+            
+            if (input.checked) {
+                if (input.dataset.correct === "true") {
+                    score++;
+                } else {
+                    l.classList.add('wrong');
+                }
+            }
+        });
+    });
+
+    let resDiv = document.getElementById("result");
+    let percentage = (score / qs.length) * 100;
+    resDiv.innerText = "النتيجة النهائية: " + score + " من " + qs.length + " (" + percentage.toFixed(1) + "%)";
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
